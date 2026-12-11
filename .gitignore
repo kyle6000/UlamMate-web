@@ -1,0 +1,8 @@
+# Keystores & signing secrets
+*.jks
+*.keystore
+*.p12
+
+# Environment & Firebase config
+.env*
+google-services.json
